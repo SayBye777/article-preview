@@ -3,13 +3,23 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+
+--verygrayblue: hsl(217, 19%, 35%);
+--darkblue: hsl(214, 17%, 51%);
+--grayblue: hsl(212, 23%, 69%);
+--lightgrayblue: hsl(210, 46%, 95%);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-verygrayblue: var(--verygrayblue);  
+  --color-darkblue: var(--darkblue);
+  --color-grayblue: var(--grayblue);
+  --color-lightgrayblue: var(--lightgrayblue);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-manrope: var(--font-manrope);
 }
 
 @media (prefers-color-scheme: dark) {
